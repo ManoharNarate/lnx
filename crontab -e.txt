@@ -1,0 +1,5 @@
+crontab -e
+
+add in file
+
+30 17 * * 0 tar -cvf /bootbackup.tar /boot

@@ -1,0 +1,5 @@
+touch f1 f2 f3
+sudo useradd TMVuser1
+sudo passwd TMVuser1
+sudo chown TMVuser1:apache f1 f2 f3
+ls -l

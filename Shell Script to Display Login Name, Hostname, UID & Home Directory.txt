@@ -1,0 +1,5 @@
+#!/bin/bash
+echo "Login Name: $USER"
+echo "Hostname: $(hostname)"
+echo "User ID: $UID"
+echo "Home Directory: $HOME"

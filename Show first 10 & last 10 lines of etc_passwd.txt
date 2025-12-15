@@ -1,0 +1,2 @@
+head /etc/passwd > first10
+tail /etc/passwd > last10

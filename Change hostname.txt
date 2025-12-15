@@ -1,0 +1,2 @@
+sudo hostnamectl set-hostname server1.example.com
+hostname

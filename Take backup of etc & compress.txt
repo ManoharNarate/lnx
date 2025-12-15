@@ -1,0 +1,6 @@
+tar -cvf etc.tar /etc
+du -sh /etc
+du -sh etc.tar
+
+bzip2 etc.tar
+du -sh etc.tar.bz2

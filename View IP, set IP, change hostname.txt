@@ -1,0 +1,5 @@
+ip addr show
+sudo ip addr add 144.16.10.100/24 dev eth0
+ip addr show
+sudo hostnamectl set-hostname TMVserver1.example.local
+hostname

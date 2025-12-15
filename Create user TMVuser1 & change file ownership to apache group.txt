@@ -1,0 +1,5 @@
+sudo useradd TMVuser1
+sudo passwd TMVuser1
+
+sudo chown TMVuser1:apache file1 file2 file3
+ls -l

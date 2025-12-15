@@ -1,0 +1,2 @@
+sudo ip addr add 144.16.10.100/24 dev eth0
+ip addr show

@@ -1,0 +1,3 @@
+tar -cvjf boot.tar.bz2 /boot
+du -sh /boot
+du -sh boot.tar.bz2
